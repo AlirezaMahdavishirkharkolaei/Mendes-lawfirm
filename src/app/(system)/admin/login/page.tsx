@@ -15,7 +15,7 @@ export default async function AdminLogin() {
   const database = await db();
   const hasAdmin = await database.prepare("SELECT 1 FROM users WHERE role = 'admin' LIMIT 1").first();
   return (
-    <SystemPanel title="Admin sign-in" label="Mendes · Control room">
+    <SystemPanel title="Admin sign-in" label="Red Theory · Control room">
       <ActionForm action={adminLogin}>
         <Field label="E-mail" htmlFor="email"><Input id="email" name="email" type="email" required autoComplete="email" /></Field>
         <Field label="Password" htmlFor="password"><Input id="password" name="password" type="password" required autoComplete="current-password" /></Field>

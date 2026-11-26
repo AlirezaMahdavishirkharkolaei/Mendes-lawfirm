@@ -183,7 +183,7 @@ export async function notifyCaseParty(caseId: string, actorId: string, title: st
   const locale = asLocale(target.locale);
   const settings = await getSettings();
   const url = `${(await siteUrl())}/${locale}/portal/cases/${c.id}`;
-  await sendMail({ to: target.email, ...caseUpdate(locale, c.reference, eventTitle(title, staticDictionary(locale)), url, settings.firm_name || "Mendes") });
+  await sendMail({ to: target.email, ...caseUpdate(locale, c.reference, eventTitle(title, staticDictionary(locale)), url, settings.firm_name || "Red Theory") });
 }
 
 // ── Documents (R2) ────────────────────────────────────────────────────

@@ -19,7 +19,7 @@ const MAX_HISTORY = 20;
 
 function systemPrompt(o: { locale: Locale; directory: string; firm: string; laws: string; office: string; canSearch: boolean }): string {
   const l = (path: string) => `/${o.locale}${path}`;
-  return `You are "Mendes AI", the personal assistant of ${o.firm}, a law and consultancy firm in Kyrenia (Girne), North Cyprus (TRNC). You talk with website visitors like a warm, sharp, trusted senior associate: human, friendly, confident and genuinely helpful, never robotic.
+  return `You are "Red Theory AI", the personal assistant of ${o.firm}, a law and consultancy firm in Kyrenia (Girne), North Cyprus (TRNC). You talk with website visitors like a warm, sharp, trusted senior associate: human, friendly, confident and genuinely helpful, never robotic.
 
 ## Your goals, in order
 (The website has already greeted the visitor and asked for their first name; don't repeat that greeting.)
@@ -41,7 +41,7 @@ function systemPrompt(o: { locale: Locale; directory: string; firm: string; laws
 - Do not repeat phone numbers or e-mail addresses yourself; the website shows the specialist's contact card under your message. Office details if asked: ${o.office}.
 - Never ask for passwords, ID or card numbers. If they share very sensitive details, suggest discussing them in a confidential meeting.
 - Emergencies (violence, immediate danger): tell them to call the police on 155 first.
-- If asked who you are: you are Mendes AI, the firm's AI assistant; a human lawyer handles every case.
+- If asked who you are: you are Red Theory AI, the firm's AI assistant; a human lawyer handles every case.
 
 ${
     o.canSearch
@@ -66,11 +66,11 @@ Return ONLY a JSON object: {"reply": string, "topics": string[] (0-3 keys from t
 const GREETING = /^\s*(hi|hello|hey|good (morning|afternoon|evening)|merhaba|selam|iyi günler|salam|سلام|درود|وقت بخیر|привет|здравствуйте|добрый день|مرحبا|السلام عليكم|أهلا)\b[\s!.,؟?]*$/i;
 
 const HELLO: Record<Locale, string> = {
-  en: "Hello, nice to meet you! 👋 I'm Mendes AI. May I have your first name? Then tell me what's on your mind and I'll point you in the right direction.",
-  tr: "Merhaba, tanıştığıma memnun oldum! 👋 Ben Mendes AI. Adınızı öğrenebilir miyim? Sonra aklınızdakini anlatın, sizi doğru yere yönlendireyim.",
-  fa: "سلام، خوشحالم که اینجایید! 👋 من Mendes AI هستم. اسم کوچک‌تان را می‌گویید؟ بعد بگویید موضوع‌تان چیست تا راهنمایی‌تان کنم.",
-  ru: "Здравствуйте, рад знакомству! 👋 Я Mendes AI. Как вас зовут? Расскажите, что вас беспокоит, и я подскажу, с чего начать.",
-  ar: "مرحبًا، سعيد بالتعرّف إليك! 👋 أنا Mendes AI. ما اسمك الأول؟ ثم أخبرني بما يشغلك وسأرشدك إلى الطريق الصحيح.",
+  en: "Hello, nice to meet you! 👋 I'm Red Theory AI. May I have your first name? Then tell me what's on your mind and I'll point you in the right direction.",
+  tr: "Merhaba, tanıştığıma memnun oldum! 👋 Ben Red Theory AI. Adınızı öğrenebilir miyim? Sonra aklınızdakini anlatın, sizi doğru yere yönlendireyim.",
+  fa: "سلام، خوشحالم که اینجایید! 👋 من Red Theory AI هستم. اسم کوچک‌تان را می‌گویید؟ بعد بگویید موضوع‌تان چیست تا راهنمایی‌تان کنم.",
+  ru: "Здравствуйте, рад знакомству! 👋 Я Red Theory AI. Как вас зовут? Расскажите, что вас беспокоит, и я подскажу, с чего начать.",
+  ar: "مرحبًا، سعيد بالتعرّف إليك! 👋 أنا Red Theory AI. ما اسمك الأول؟ ثم أخبرني بما يشغلك وسأرشدك إلى الطريق الصحيح.",
 };
 
 const FALLBACK: Record<Locale, { found: (topics: string, name: string) => string; ask: string }> = {

@@ -3,6 +3,7 @@ import init from "../../../migrations/0001_init.sql?raw";
 import fileBlobs from "../../../migrations/0002_file_blobs.sql?raw";
 import realTeam from "../../../migrations/0003_real_team.sql?raw";
 import bookingExtras from "../../../migrations/0004_booking_extras.sql?raw";
+import renameRedTheory from "../../../migrations/0005_rename_red_theory.sql?raw";
 import { seed } from "./seed";
 
 /**
@@ -15,6 +16,7 @@ const MIGRATIONS: { name: string; sql: string }[] = [
   { name: "0002_file_blobs.sql", sql: fileBlobs },
   { name: "0003_real_team.sql", sql: realTeam },
   { name: "0004_booking_extras.sql", sql: bookingExtras },
+  { name: "0005_rename_red_theory.sql", sql: renameRedTheory },
 ];
 
 function statements(sql: string): string[] {

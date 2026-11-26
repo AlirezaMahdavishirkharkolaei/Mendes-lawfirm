@@ -36,7 +36,7 @@ export function Select({ children, ...props }: SelectHTMLAttributes<HTMLSelectEl
 export function Checkbox({ label, ...props }: InputHTMLAttributes<HTMLInputElement> & { label: ReactNode }) {
   return (
     <label className="flex cursor-pointer items-start gap-3 text-ui text-ivory-muted">
-      <input type="checkbox" {...props} className="mt-0.5 h-4 w-4 shrink-0 accent-[#c9a96a]" />
+      <input type="checkbox" {...props} className="mt-0.5 h-4 w-4 shrink-0 accent-[var(--rt-gold)]" />
       <span>{label}</span>
     </label>
   );

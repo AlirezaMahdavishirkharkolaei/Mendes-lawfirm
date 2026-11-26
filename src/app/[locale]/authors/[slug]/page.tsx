@@ -20,7 +20,7 @@ async function author(slug: string) {
 
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const a = await author((await params).slug);
-  return a ? { title: a.name, description: `${a.name}${a.university ? ` — ${a.university}` : ""} · Mendes Insights` } : {};
+  return a ? { title: a.name, description: `${a.name}${a.university ? ` — ${a.university}` : ""} · Red Theory Insights` } : {};
 }
 
 export default async function AuthorPage({ params }: { params: Params }) {

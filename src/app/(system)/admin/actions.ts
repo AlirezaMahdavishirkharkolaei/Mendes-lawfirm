@@ -78,7 +78,7 @@ export async function adminLogin(_: AdminState, form: FormData): Promise<AdminSt
 export async function setAdminLang(form: FormData) {
   await guard(["admin", "lawyer"]);
   const { cookies } = await import("next/headers");
-  (await cookies()).set("mendes_admin_lang", form.get("lang") === "tr" ? "tr" : "en", { path: "/", maxAge: 31536000, sameSite: "lax", secure: true, httpOnly: true });
+  (await cookies()).set("rt_admin_lang", form.get("lang") === "tr" ? "tr" : "en", { path: "/", maxAge: 31536000, sameSite: "lax", secure: true, httpOnly: true });
   forgetAll();
   revalidatePath("/admin", "layout");
 }
@@ -145,7 +145,7 @@ async function invite(userId: string, email: string, locale: Locale) {
   const token = await issueUserToken(userId, "invite", 7 * 24);
   const settings = await getSettings();
   const url = `${(await siteUrl())}/${locale}/portal/reset?t=${encodeURIComponent(token)}`;
-  return sendMail({ to: email, ...accountLink(locale, "invite", url, settings.firm_name || "Mendes") });
+  return sendMail({ to: email, ...accountLink(locale, "invite", url, settings.firm_name || "Red Theory") });
 }
 
 export async function createUserAdmin(_: AdminState, form: FormData): Promise<AdminState> {
@@ -519,7 +519,7 @@ export async function saveSettings(_: AdminState, form: FormData): Promise<Admin
 export async function testEmail(_: AdminState, form: FormData): Promise<AdminState> {
   const actor = await guard();
   const to = str(form, "to", 200) || actor.email;
-  const r = await sendMail({ to, subject: "Mendes — test e-mail", html: "<p>E-mail sending from the Mendes platform works.</p>", text: "E-mail sending from the Mendes platform works." });
+  const r = await sendMail({ to, subject: "Red Theory — test e-mail", html: "<p>E-mail sending from the Red Theory platform works.</p>", text: "E-mail sending from the Red Theory platform works." });
   return r.ok ? { ok: true, message: `Test e-mail sent to ${to}.` } : { error: `Sending failed: ${r.error}` };
 }
 

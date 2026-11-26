@@ -16,9 +16,9 @@ export function nl2br(value: string): string {
 
 export function button(href: string, label: string, tone: "gold" | "dark" | "outline" = "gold"): string {
   const styles = {
-    gold: "background:#c9a96a;color:#0b0b0d;border:1px solid #c9a96a;",
+    gold: "background:#9e1f31;color:#fbf3e6;border:1px solid #9e1f31;",
     dark: "background:#141417;color:#f4efe6;border:1px solid #3a3426;",
-    outline: "background:transparent;color:#8a6d3b;border:1px solid #c9a96a;",
+    outline: "background:transparent;color:#9e1f31;border:1px solid #9e1f31;",
   }[tone];
   return `<a href="${esc(href)}" style="${styles}display:inline-block;padding:14px 28px;margin:6px 8px 6px 0;font:600 14px/1 Helvetica,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border-radius:2px">${esc(label)}</a>`;
 }
@@ -34,13 +34,13 @@ export function table(rows: string[]): string {
 /** Wraps content in the branded e-mail shell (inline styles for clients). */
 export function shell(opts: { locale?: Locale; title: string; preheader?: string; body: string; firm?: string }): string {
   const dir = localeMeta[opts.locale ?? "en"].dir;
-  const firm = esc(opts.firm ?? "Mendes");
+  const firm = esc(opts.firm ?? "Red Theory");
   return `<!doctype html><html lang="${opts.locale ?? "en"}" dir="${dir}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>${esc(opts.title)}</title></head>
 <body style="margin:0;padding:0;background:#f4efe6">
 <span style="display:none;opacity:0;max-height:0;overflow:hidden">${esc(opts.preheader ?? "")}</span>
 <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#f4efe6;padding:32px 12px"><tr><td align="center">
 <table role="presentation" width="600" cellspacing="0" cellpadding="0" style="max-width:600px;width:100%;background:#ffffff;border:1px solid #e6dcc6">
-<tr><td style="background:#0b0b0d;padding:28px 36px;border-bottom:2px solid #c9a96a">
+<tr><td style="background:#0b0b0d;padding:28px 36px;border-bottom:2px solid #9e1f31">
 <div style="font:400 26px/1 Georgia,'Times New Roman',serif;letter-spacing:.32em;color:#e8d5a8;text-transform:uppercase">${firm}</div>
 <div style="margin-top:8px;font:11px/1 Helvetica,Arial,sans-serif;letter-spacing:.3em;color:#8a8170;text-transform:uppercase">Law · Consultancy · North Cyprus</div>
 </td></tr>

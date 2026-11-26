@@ -14,11 +14,11 @@ export function Hero({ eyebrow, headline, sub, primary, secondary, scroll }: { e
         <div data-depth="0.6" className="absolute -end-40 top-24 -z-10 hidden h-[560px] w-[560px] md:block lg:-end-20 xl:end-[1%]">
           <Seal className="absolute inset-0 h-full w-full opacity-40" bare />
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/mendes-crest.webp" alt="" aria-hidden className="crest-float absolute inset-0 m-auto h-[64%] opacity-80 drop-shadow-[0_0_40px_rgba(201,169,106,0.25)]" />
+          <img src="/brand/redtheory-mark.webp" alt="" aria-hidden className="crest-float absolute inset-0 m-auto h-[64%] opacity-80 drop-shadow-[0_0_40px_rgba(201,169,106,0.25)]" />
         </div>
       </HeroParallax>
 
-      <div className="mx-auto w-full max-w-[var(--mendes-width-structural)] px-5 sm:px-8 lg:px-14">
+      <div className="mx-auto w-full max-w-[var(--rt-width-structural)] px-5 sm:px-8 lg:px-14">
         <p className="label fade-in flex items-center gap-3">
           <span aria-hidden className="draw-line inline-block h-px w-14 bg-gold" />
           {eyebrow}

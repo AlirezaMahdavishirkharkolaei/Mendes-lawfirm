@@ -13,7 +13,7 @@ export default async function Setup() {
   const database = await db();
   const hasAdmin = !!(await database.prepare("SELECT 1 FROM users WHERE role = 'admin' LIMIT 1").first());
   return (
-    <SystemPanel title={hasAdmin ? "Reset admin access" : "First-run setup"} label="Mendes · Create admin">
+    <SystemPanel title={hasAdmin ? "Reset admin access" : "First-run setup"} label="Red Theory · Create admin">
       <p className="mb-8 text-ui text-ivory-muted">Enter the <code className="text-gold">ADMIN_SETUP_TOKEN</code> secret configured for this deployment. {hasAdmin ? " An admin already exists: enter that admin's e-mail and a new password to reset it." : " This creates the first admin account."}</p>
       {!optional("ADMIN_SETUP_TOKEN") && (
         <Notice tone="danger" className="mb-8">

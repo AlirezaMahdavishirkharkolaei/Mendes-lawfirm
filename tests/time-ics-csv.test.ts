@@ -20,7 +20,7 @@ describe("time zones", () => {
 
 describe("meetingIcs", () => {
   it("produces a valid, folded calendar event", () => {
-    const ics = meetingIcs({ uid: "abc", start: new Date("2026-12-01T07:00:00Z"), minutes: 45, title: "Mendes — consultation", description: "Video link: https://meet.google.com/xyz-abcd-efg, see you", location: "Online" });
+    const ics = meetingIcs({ uid: "abc", start: new Date("2026-12-01T07:00:00Z"), minutes: 45, title: "Red Theory — consultation", description: "Video link: https://meet.google.com/xyz-abcd-efg, see you", location: "Online" });
     expect(ics).toContain("BEGIN:VCALENDAR");
     expect(ics).toContain("DTSTART:20261201T070000Z");
     expect(ics).toContain("DTEND:20261201T074500Z");

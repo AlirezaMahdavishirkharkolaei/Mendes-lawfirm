@@ -77,7 +77,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               <span className="text-gold-deep">”</span>
             </blockquote>
           </Reveal>
-          <p className="mt-10 font-mono text-[0.7rem] uppercase tracking-[0.24em] text-gold-deep">— Mendes</p>
+          <p className="mt-10 font-mono text-[0.7rem] uppercase tracking-[0.24em] text-gold-deep">— Red Theory</p>
         </Container>
       </section>
 

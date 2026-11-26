@@ -1,8 +1,8 @@
-# Mendes — Project Overview
+# Red Theory — Project Overview
 
 ## What this is
 
-Mendes is the public website and the client and operations platform of Mendes Law & Consultancy in Kyrenia (Girne), North Cyprus. It serves five audiences:
+Red Theory is the public website and the client and operations platform of Red Theory Law & Consultancy in Kyrenia (Girne), North Cyprus. It serves five audiences:
 
 | Audience | What they get |
 |---|---|

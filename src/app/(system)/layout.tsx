@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import "../globals.css";
 import { themeBootScript } from "@/lib/boot-scripts";
 
-export const metadata: Metadata = { title: "Mendes", robots: { index: false, follow: false } };
+export const metadata: Metadata = { title: "Red Theory", robots: { index: false, follow: false } };
 
 export default function SystemLayout({ children }: { children: ReactNode }) {
   return (

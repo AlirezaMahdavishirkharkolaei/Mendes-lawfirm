@@ -50,7 +50,7 @@ export function Intro({ tagline }: { tagline: string }) {
   }, []);
 
   if (gone) return null;
-  const letters = "MENDES".split("");
+  const letters = "RED THEORY".split("");
 
   return (
     <div ref={ref} className="intro" aria-hidden role="presentation">
@@ -73,12 +73,12 @@ export function Intro({ tagline }: { tagline: string }) {
             <circle className="intro-ring-inner" cx="100" cy="100" r="90" fill="none" stroke="url(#intro-gold)" strokeWidth="0.4" strokeDasharray="0.6 3.2" />
           </svg>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className="intro-crest" src="/brand/mendes-crest.webp" alt="" width={540} height={660} fetchPriority="high" />
+          <img className="intro-crest" src="/brand/redtheory-mark.webp" alt="" width={540} height={660} fetchPriority="high" />
           <span className="intro-sheen" />
         </div>
         <p className="intro-name" dir="ltr">
           {letters.map((c, i) => (
-            <span key={i} style={{ animationDelay: `${1250 + i * 85}ms` }}>{c}</span>
+            <span key={i} style={{ animationDelay: `${1250 + i * 85}ms` }}>{c === " " ? "\u00a0" : c}</span>
           ))}
         </p>
         <p className="intro-tagline">{tagline}</p>

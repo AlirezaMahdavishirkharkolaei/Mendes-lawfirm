@@ -19,11 +19,11 @@ interface Msg {
   topics?: { key: string; label: string }[];
 }
 
-const STORE = "mendes_chat";
+const STORE = "rt_chat";
 
-/** Opens the assistant from anywhere: window.dispatchEvent(new CustomEvent("mendes:chat", { detail: "question" })) */
+/** Opens the assistant from anywhere: window.dispatchEvent(new CustomEvent("rt:chat", { detail: "question" })) */
 export function openChat(prefill?: string) {
-  window.dispatchEvent(new CustomEvent("mendes:chat", { detail: prefill }));
+  window.dispatchEvent(new CustomEvent("rt:chat", { detail: prefill }));
 }
 
 export function ChatWidget({ locale, t, bookingHref, privacyLabel }: { locale: string; t: Dictionary["chat"]; bookingHref: string; privacyLabel: string }) {
@@ -95,8 +95,8 @@ export function ChatWidget({ locale, t, bookingHref, privacyLabel }: { locale: s
       if (prefill) setInput(prefill);
       setTimeout(() => inputRef.current?.focus(), 350);
     };
-    window.addEventListener("mendes:chat", handler);
-    return () => window.removeEventListener("mendes:chat", handler);
+    window.addEventListener("rt:chat", handler);
+    return () => window.removeEventListener("rt:chat", handler);
   }, [restore]);
 
   useEffect(() => {
@@ -125,7 +125,7 @@ export function ChatWidget({ locale, t, bookingHref, privacyLabel }: { locale: s
           setOpen((v) => !v);
         }}
         aria-expanded={open}
-        aria-controls="mendes-chat"
+        aria-controls="rt-chat"
         className={`pulse-ring fixed bottom-6 end-6 z-[55] flex h-16 items-center gap-3 rounded-full border border-gold/60 bg-night-2/90 pe-2 ps-2 text-ivory shadow-[0_20px_60px_-15px_rgba(201,169,106,0.6)] backdrop-blur-xl transition-all duration-500 ease-editorial hover:border-gold sm:pe-6 ${open ? "pointer-events-none translate-y-4 opacity-0" : "opacity-100"}`}
       >
         <span className="grid h-12 w-12 place-items-center rounded-full bg-gold-sheen text-on-gold">
@@ -138,16 +138,16 @@ export function ChatWidget({ locale, t, bookingHref, privacyLabel }: { locale: s
       </button>
 
       <section
-        id="mendes-chat"
+        id="rt-chat"
         role="dialog"
         aria-label={t.title}
         aria-modal="false"
-        className={`fixed bottom-0 end-0 z-[56] flex h-[min(720px,100dvh)] w-full flex-col overflow-hidden border-line bg-night-2/95 shadow-[0_40px_120px_-20px_var(--mendes-shadow)] backdrop-blur-2xl transition-all duration-700 ease-editorial sm:bottom-6 sm:end-6 sm:h-[min(680px,calc(100dvh-3rem))] sm:w-[420px] sm:rounded-[6px] sm:border ${open ? "visible translate-y-0 opacity-100" : "invisible translate-y-8 opacity-0"}`}
+        className={`fixed bottom-0 end-0 z-[56] flex h-[min(720px,100dvh)] w-full flex-col overflow-hidden border-line bg-night-2/95 shadow-[0_40px_120px_-20px_var(--rt-shadow)] backdrop-blur-2xl transition-all duration-700 ease-editorial sm:bottom-6 sm:end-6 sm:h-[min(680px,calc(100dvh-3rem))] sm:w-[420px] sm:rounded-[6px] sm:border ${open ? "visible translate-y-0 opacity-100" : "invisible translate-y-8 opacity-0"}`}
       >
         <header className="relative flex items-start justify-between gap-4 border-b border-line px-6 py-5">
           <div className="aurora pointer-events-none absolute inset-0 opacity-60" aria-hidden />
           <div className="relative">
-            <p className="label">AI · Mendes</p>
+            <p className="label">AI · Red Theory</p>
             <h2 className="mt-2 font-display text-2xl font-light">{t.title}</h2>
             <p className="mt-1 text-ui-sm text-ivory-muted">{t.subtitle}</p>
           </div>

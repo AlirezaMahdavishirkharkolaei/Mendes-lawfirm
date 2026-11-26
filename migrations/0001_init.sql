@@ -1,4 +1,4 @@
--- Mendes platform — initial schema (Cloudflare D1 / SQLite).
+-- Red Theory platform — initial schema (Cloudflare D1 / SQLite).
 --
 -- Applied automatically on first request by src/lib/db/migrate.ts, and
 -- also compatible with `cf d1 migrations apply <database-id>`.

@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const base = (await siteUrl());
   return {
     metadataBase: new URL(base),
-    title: { default: d.meta.title, template: `%s · Mendes` },
+    title: { default: d.meta.title, template: `%s · Red Theory` },
     description: d.meta.description,
     alternates: {
       canonical: `/${locale}`,

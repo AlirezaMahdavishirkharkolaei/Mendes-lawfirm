@@ -144,10 +144,10 @@ async function extrasFor(b: Booking, settings: Record<string, string>): Promise<
 }
 
 function invite(b: Booking, settings: Record<string, string>, cancelled = false) {
-  const firm = settings.firm_name || "Mendes";
+  const firm = settings.firm_name || "Red Theory";
   const online = b.meeting_mode !== "office";
   return {
-    filename: cancelled ? "mendes-meeting-cancelled.ics" : "mendes-meeting.ics",
+    filename: cancelled ? "red-theory-meeting-cancelled.ics" : "red-theory-meeting.ics",
     contentType: "text/calendar; charset=utf-8",
     content: meetingIcs({
       uid: b.id,
@@ -196,7 +196,7 @@ export async function createBooking(input: BookingInput, extra: { userId?: strin
   const booking = (await getBooking(id))!;
 
   const settings = await getSettings();
-  const firm = settings.firm_name || "Mendes";
+  const firm = settings.firm_name || "Red Theory";
   const boss = emailList(settings.boss_email);
   if (boss.length) {
     const m = bookingRequestToBoss(booking, await decisionLinks(id), firm);
@@ -234,7 +234,7 @@ export async function decideBooking(
   const approved = status === "approved";
   await sendMail({
     to: updated.email,
-    ...bookingDecision(updated, locale, approved, rebook, settings.firm_name || "Mendes", await extrasFor(updated, settings)),
+    ...bookingDecision(updated, locale, approved, rebook, settings.firm_name || "Red Theory", await extrasFor(updated, settings)),
     ...(approved ? { attachments: [invite(updated, settings)] } : {}),
   });
   await audit(actor, `booking.${status}`, "booking", id, { note: note ?? null });
@@ -273,7 +273,7 @@ export async function cancelByClient(token: string): Promise<{ ok: boolean; book
   const settings = await getSettings();
   const boss = emailList(settings.boss_email);
   if (boss.length) {
-    await sendMail({ to: boss, ...bookingCancelledToBoss(booking, settings.firm_name || "Mendes"), attachments: booking.status === "approved" ? [invite(booking, settings, true)] : undefined });
+    await sendMail({ to: boss, ...bookingCancelledToBoss(booking, settings.firm_name || "Red Theory"), attachments: booking.status === "approved" ? [invite(booking, settings, true)] : undefined });
   }
   await audit(booking.email, "booking.cancelled_by_client", "booking", booking.id);
   return { ok: true, booking: (await getBooking(booking.id))! };
@@ -291,7 +291,7 @@ export async function sendReminders(): Promise<number> {
   const settings = await getSettings();
   let sent = 0;
   for (const b of due) {
-    const r = await sendMail({ to: b.email, ...bookingReminder(b, asLocale(b.locale), settings.firm_name || "Mendes", await extrasFor(b, settings)) });
+    const r = await sendMail({ to: b.email, ...bookingReminder(b, asLocale(b.locale), settings.firm_name || "Red Theory", await extrasFor(b, settings)) });
     if (r.ok) {
       await database.prepare("UPDATE bookings SET reminder_sent_at = ? WHERE id = ?").bind(now(), b.id).run();
       sent++;
