@@ -52,7 +52,7 @@ ${table([
   row("Message", nl2br(b.message)),
 ])}
 <p style="margin:26px 0 8px">${button(links.approve, "✓ Approve this time", "gold")}${button(links.reject, "✕ Reject — ask for another time", "dark")}</p>
-<p style="color:#8a8170;font-size:13px">Each button opens a confirmation page, so a link preview can never decide a request by accident. When you confirm, the client is e-mailed automatically in their own language. You can also manage all requests in the <a href="${esc(links.admin)}" style="color:#9e1f31">admin panel</a>.</p>`;
+<p style="color:#8a8170;font-size:13px">Each button opens a confirmation page, so a link preview can never decide a request by accident. When you confirm, the client is e-mailed automatically in their own language. You can also manage all requests in the <a href="${esc(links.admin)}" style="color:#8a6d3b">admin panel</a>.</p>`;
   return mail(`New meeting request — ${b.name} · ${when}`, shell({ title: "New meeting request", preheader: `${b.name} · ${when}`, body, firm }), {
     replyTo: b.email,
   });
@@ -67,7 +67,7 @@ function clientDetails(b: BookingLike, locale: Locale, extras: BookingExtras = {
   return table([
     row(d.mail.when, `<strong>${esc(formatDate(b.slot_start, locale, true))}</strong> (North Cyprus) · ${b.duration_min} ${d.common.minutes}`),
     ...(local && local !== formatDate(b.slot_start, locale, true) ? [row(d.mail.localTime, `${esc(local)} (${esc(extras.clientTz)})`)] : []),
-    ...(extras.meetingLink && b.meeting_mode !== "office" ? [row(d.mail.meetingLink, `<a href="${esc(extras.meetingLink)}" style="color:#9e1f31">${esc(extras.meetingLink)}</a>`)] : []),
+    ...(extras.meetingLink && b.meeting_mode !== "office" ? [row(d.mail.meetingLink, `<a href="${esc(extras.meetingLink)}" style="color:#8a6d3b">${esc(extras.meetingLink)}</a>`)] : []),
     row(d.mail.mode, b.meeting_mode === "office" ? d.booking.office : d.booking.online),
     row(d.mail.topic, esc(topicLabel(b.topic, locale))),
   ]);
@@ -76,7 +76,7 @@ function clientDetails(b: BookingLike, locale: Locale, extras: BookingExtras = {
 function manageLink(locale: Locale, url?: string) {
   if (!url) return "";
   const d = staticDictionary(locale);
-  return `<p style="margin-top:22px;font-size:13px"><a href="${esc(url)}" style="color:#9e1f31">${esc(d.mail.manage)} →</a></p>`;
+  return `<p style="margin-top:22px;font-size:13px"><a href="${esc(url)}" style="color:#8a6d3b">${esc(d.mail.manage)} →</a></p>`;
 }
 
 export function bookingReceived(b: BookingLike, locale: Locale, firm: string, extras: BookingExtras = {}) {
@@ -131,6 +131,6 @@ export function articleDecision(locale: Locale, status: "published" | "revision"
   const d = staticDictionary(locale);
   const subject = fill(d.mail.articleSubject, { title });
   const lead = status === "published" ? d.mail.articlePublished : status === "revision" ? d.mail.articleRevision : d.mail.articleRejected;
-  const body = `<p>${esc(lead)}</p>${status === "published" ? `<p><a href="${esc(url)}" style="color:#9e1f31;font-weight:600">${esc(url)}</a></p>` : ""}${note ? `<blockquote style="margin:18px 0;padding:12px 18px;border-inline-start:3px solid #c9a96a;background:#faf7f1">${nl2br(note)}</blockquote>` : ""}`;
+  const body = `<p>${esc(lead)}</p>${status === "published" ? `<p><a href="${esc(url)}" style="color:#8a6d3b;font-weight:600">${esc(url)}</a></p>` : ""}${note ? `<blockquote style="margin:18px 0;padding:12px 18px;border-inline-start:3px solid #c9a96a;background:#faf7f1">${nl2br(note)}</blockquote>` : ""}`;
   return mail(subject, shell({ locale, title: subject, body, firm }));
 }

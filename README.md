@@ -1,6 +1,6 @@
-# Red Theory — Law & Consultancy Platform
+# Mendes — Law & Consultancy Platform
 
-A multilingual law-firm platform for **Red Theory Law & Consultancy** (Kyrenia, North Cyprus), running entirely on Cloudflare's free tier.
+A multilingual law-firm platform for **Mendes Law & Consultancy** (Kyrenia, North Cyprus), running entirely on Cloudflare's free tier.
 
 | | |
 |---|---|

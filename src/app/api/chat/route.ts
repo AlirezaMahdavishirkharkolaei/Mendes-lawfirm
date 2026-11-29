@@ -27,7 +27,7 @@ export async function POST(request: Request) {
     sessionId: parsed.data.sessionId,
     message: parsed.data.message,
     locale: asLocale(parsed.data.locale),
-    firm: settings.firm_name || "Red Theory Law & Consultancy",
+    firm: settings.firm_name || "Mendes Law & Consultancy",
   });
   return Response.json(result, { headers: { "cache-control": "no-store" } });
 }

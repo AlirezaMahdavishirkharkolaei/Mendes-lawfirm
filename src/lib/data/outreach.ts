@@ -117,7 +117,7 @@ const INTEREST_PITCH: Record<string, string> = {
 
 async function draftFor(prospect: Prospect, history: OutreachMessage[]): Promise<{ subject: string; body: string } | null> {
   const settings = await getSettings();
-  const firm = settings.firm_name || "Red Theory Law & Consultancy";
+  const firm = settings.firm_name || "Mendes Law & Consultancy";
   const language = localeMeta[asLocale(prospect.language)].label;
   const booking = `${(await siteUrl())}/${asLocale(prospect.language)}/booking?topic=${prospect.interest === "construction" ? "construction" : prospect.interest === "investment" ? "investment" : "company_formation"}`;
   const isReply = history.some((m) => m.direction === "inbound");
@@ -200,7 +200,7 @@ export async function approveAndSend(messageId: string, actor: string, edits?: {
   const body = edits?.body?.trim() || message.body;
   const token = await signPayload({ e: prospect.email, p: "unsub" }, 3650 * 86400);
   const unsub = `${(await siteUrl())}/unsubscribe?t=${encodeURIComponent(token)}`;
-  const firm = settings.firm_name || "Red Theory";
+  const firm = settings.firm_name || "Mendes";
   const replyTo = emailList(settings.outreach_reply_to || settings.boss_email)[0];
   const html = shell({
     locale: asLocale(prospect.language),

@@ -63,11 +63,11 @@ const TEAM: Team[] = [
       ar: "المؤسِّسة والشريكة المديرة",
     },
     biography: {
-      en: "Diğdem Koç founded Red Theory and leads the firm. She brings over 25 years of practice in TRNC property and constitutional law, and personally oversees every client relationship from the first meeting.",
-      tr: "Diğdem Koç, Red Theory'nin kurucusu ve yöneticisidir. KKTC taşınmaz ve anayasa hukukunda 25 yılı aşkın deneyime sahiptir ve her müvekkil ilişkisini ilk görüşmeden itibaren bizzat takip eder.",
-      fa: "دیغدم کوچ بنیان‌گذار و مدیر مؤسسه Red Theory است. او بیش از ۲۵ سال سابقه در حقوق املاک و حقوق اساسی قبرس شمالی دارد و رابطه با هر موکل را از نخستین جلسه شخصاً هدایت می‌کند.",
-      ru: "Дидем Коч — основатель и руководитель Red Theory. Более 25 лет практики в области права недвижимости и конституционного права ТРСК; лично курирует работу с каждым клиентом с первой встречи.",
-      ar: "ديغدم كوتش مؤسِّسة مكتب Red Theory ومديرته، ولديها أكثر من 25 عامًا من الخبرة في قانون العقارات والقانون الدستوري في شمال قبرص، وتتابع بنفسها كل علاقة مع العملاء منذ الاجتماع الأول.",
+      en: "Diğdem Koç founded Mendes and leads the firm. She brings over 25 years of practice in TRNC property and constitutional law, and personally oversees every client relationship from the first meeting.",
+      tr: "Diğdem Koç, Mendes'in kurucusu ve yöneticisidir. KKTC taşınmaz ve anayasa hukukunda 25 yılı aşkın deneyime sahiptir ve her müvekkil ilişkisini ilk görüşmeden itibaren bizzat takip eder.",
+      fa: "دیغدم کوچ بنیان‌گذار و مدیر مؤسسه مندس است. او بیش از ۲۵ سال سابقه در حقوق املاک و حقوق اساسی قبرس شمالی دارد و رابطه با هر موکل را از نخستین جلسه شخصاً هدایت می‌کند.",
+      ru: "Дидем Коч — основатель и руководитель Mendes. Более 25 лет практики в области права недвижимости и конституционного права ТРСК; лично курирует работу с каждым клиентом с первой встречи.",
+      ar: "ديغدم كوتش مؤسِّسة مكتب منديس ومديرته، ولديها أكثر من 25 عامًا من الخبرة في قانون العقارات والقانون الدستوري في شمال قبرص، وتتابع بنفسها كل علاقة مع العملاء منذ الاجتماع الأول.",
     },
     specialties: ["real_estate", "company_formation", "construction", "litigation", "family", "criminal", "employment", "intellectual_property"],
     languages: ["Turkish", "English"],
@@ -166,7 +166,7 @@ const LAWS: LawSeed[] = [
 ];
 
 const DEFAULT_SETTINGS: Record<string, string> = {
-  firm_name: "Red Theory Law & Consultancy",
+  firm_name: "Mendes Law & Consultancy",
   boss_email: "av.digdemkoc@outlook.com",
   owner_email: "",
   report_recipients: "",

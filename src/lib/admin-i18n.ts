@@ -3,7 +3,7 @@ import { cookies } from "next/headers";
 import { ADMIN_TR } from "./admin-tr";
 
 export type AdminLang = "en" | "tr";
-export const ADMIN_LANG_COOKIE = "rt_admin_lang";
+export const ADMIN_LANG_COOKIE = "mendes_admin_lang";
 
 export async function adminLang(): Promise<AdminLang> {
   return (await cookies()).get(ADMIN_LANG_COOKIE)?.value === "tr" ? "tr" : "en";

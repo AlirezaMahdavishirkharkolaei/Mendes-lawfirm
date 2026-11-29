@@ -20,7 +20,7 @@ export interface User {
   created_at: string;
 }
 
-const COOKIE = "rt_session";
+const COOKIE = "mendes_session";
 const SESSION_DAYS = 14;
 const USER_COLUMNS = "id, email, name, phone, role, university, bio, slug, locale, is_active, created_at";
 

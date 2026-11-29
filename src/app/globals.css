@@ -3,52 +3,52 @@
 @import "../styles/fonts.css";
 
 @theme inline {
-  --color-night: var(--rt-night);
-  --color-night-2: var(--rt-night-2);
-  --color-night-3: var(--rt-night-3);
-  --color-paper: var(--rt-paper);
-  --color-paper-2: var(--rt-paper-2);
-  --color-ivory: var(--rt-ivory);
-  --color-ivory-muted: var(--rt-ivory-muted);
-  --color-ink: var(--rt-ink);
-  --color-ink-muted: var(--rt-ink-muted);
-  --color-gold: var(--rt-gold);
-  --color-gold-light: var(--rt-gold-light);
-  --color-gold-deep: var(--rt-gold-deep);
-  --color-line: var(--rt-line);
-  --color-line-strong: var(--rt-line-strong);
-  --color-success: var(--rt-success);
-  --color-danger: var(--rt-danger);
-  --color-warning: var(--rt-warning);
-  --color-on-gold: var(--rt-on-gold);
-  --color-fill-1: var(--rt-fill-1);
-  --color-fill-2: var(--rt-fill-2);
-  --color-fill-3: var(--rt-fill-3);
+  --color-night: var(--mendes-night);
+  --color-night-2: var(--mendes-night-2);
+  --color-night-3: var(--mendes-night-3);
+  --color-paper: var(--mendes-paper);
+  --color-paper-2: var(--mendes-paper-2);
+  --color-ivory: var(--mendes-ivory);
+  --color-ivory-muted: var(--mendes-ivory-muted);
+  --color-ink: var(--mendes-ink);
+  --color-ink-muted: var(--mendes-ink-muted);
+  --color-gold: var(--mendes-gold);
+  --color-gold-light: var(--mendes-gold-light);
+  --color-gold-deep: var(--mendes-gold-deep);
+  --color-line: var(--mendes-line);
+  --color-line-strong: var(--mendes-line-strong);
+  --color-success: var(--mendes-success);
+  --color-danger: var(--mendes-danger);
+  --color-warning: var(--mendes-warning);
+  --color-on-gold: var(--mendes-on-gold);
+  --color-fill-1: var(--mendes-fill-1);
+  --color-fill-2: var(--mendes-fill-2);
+  --color-fill-3: var(--mendes-fill-3);
 
-  --font-display: var(--rt-font-display);
-  --font-body: var(--rt-font-body);
-  --font-mono: var(--rt-font-mono);
+  --font-display: var(--mendes-font-display);
+  --font-body: var(--mendes-font-body);
+  --font-mono: var(--mendes-font-mono);
 
-  --text-ui-sm: var(--rt-text-ui-sm);
-  --text-ui: var(--rt-text-ui);
-  --text-body: var(--rt-text-body);
+  --text-ui-sm: var(--mendes-text-ui-sm);
+  --text-ui: var(--mendes-text-ui);
+  --text-body: var(--mendes-text-body);
   --text-body--line-height: 1.7;
-  --text-lead: var(--rt-text-lead);
+  --text-lead: var(--mendes-text-lead);
   --text-lead--line-height: 1.65;
-  --text-h3: var(--rt-text-h3);
+  --text-h3: var(--mendes-text-h3);
   --text-h3--line-height: 1.2;
-  --text-h2: var(--rt-text-h2);
+  --text-h2: var(--mendes-text-h2);
   --text-h2--line-height: 1.08;
-  --text-h1: var(--rt-text-h1);
+  --text-h1: var(--mendes-text-h1);
   --text-h1--line-height: 1.04;
-  --text-display: var(--rt-text-display);
+  --text-display: var(--mendes-text-display);
   --text-display--line-height: 0.98;
 
   --tracking-luxe: 0.32em;
   --tracking-label: 0.22em;
 
-  --ease-editorial: var(--rt-ease-editorial);
-  --ease-silk: var(--rt-ease-silk);
+  --ease-editorial: var(--mendes-ease-editorial);
+  --ease-silk: var(--mendes-ease-silk);
 }
 
 /* ── Base ───────────────────────────────────────────────────────────── */
@@ -83,7 +83,7 @@ html[data-theme="light"] { color-scheme: light; }
 html[dir="rtl"] body,
 html[dir="rtl"] .font-display,
 html[dir="rtl"] .font-body {
-  font-family: var(--rt-font-rtl);
+  font-family: var(--mendes-font-rtl);
 }
 html[dir="rtl"] [class*="tracking-"] {
   letter-spacing: 0 !important;
@@ -122,7 +122,7 @@ html[data-theme="light"] .grain::before { opacity: 0.035; mix-blend-mode: multip
   color: var(--color-gold);
 }
 .gold-text {
-  background: linear-gradient(100deg, #9b1f30 0%, #ee8b93 30%, #d9505f 50%, #f3d9b1 68%, #9b1f30 100%);
+  background: linear-gradient(100deg, #8a6d3b 0%, #e8d5a8 35%, #c9a96a 55%, #f6e7c1 70%, #8a6d3b 100%);
   background-size: 220% auto;
   -webkit-background-clip: text;
   background-clip: text;
@@ -130,7 +130,7 @@ html[data-theme="light"] .grain::before { opacity: 0.035; mix-blend-mode: multip
   animation: shimmer 9s linear infinite;
 }
 html[data-theme="light"] .gold-text {
-  background-image: linear-gradient(100deg, #5c0d19 0%, #a11d30 35%, #7e1424 55%, #b8924c 72%, #5c0d19 100%);
+  background-image: linear-gradient(100deg, #5a4216 0%, #a5803a 35%, #7a5a22 55%, #b8924c 70%, #5a4216 100%);
 }
 @keyframes shimmer {
   to { background-position: 220% center; }
@@ -190,12 +190,12 @@ html[data-theme="light"] .gold-text {
 /* ── Motion primitives ──────────────────────────────────────────────── */
 .reveal {
   transition:
-    opacity var(--rt-duration-reveal) var(--ease-editorial),
-    transform var(--rt-duration-reveal) var(--ease-editorial),
-    filter var(--rt-duration-reveal) var(--ease-editorial),
+    opacity var(--mendes-duration-reveal) var(--ease-editorial),
+    transform var(--mendes-duration-reveal) var(--ease-editorial),
+    filter var(--mendes-duration-reveal) var(--ease-editorial),
     clip-path 1.2s var(--ease-editorial);
 }
-.reveal[data-visible="false"] { opacity: 0; transform: translateY(var(--rt-reveal-distance)); filter: blur(6px); }
+.reveal[data-visible="false"] { opacity: 0; transform: translateY(var(--mendes-reveal-distance)); filter: blur(6px); }
 .reveal[data-visible="true"] { opacity: 1; transform: none; filter: none; }
 .reveal[data-effect="clip"][data-visible="false"] { clip-path: inset(0 0 100% 0); transform: translateY(18px); filter: none; }
 .reveal[data-effect="clip"][data-visible="true"] { clip-path: inset(0 0 0 0); }
@@ -230,14 +230,14 @@ html[dir="rtl"] .draw-line { transform-origin: right; }
 /* Crest gently floating in the hero */
 .crest-float { animation: crest-float 9s var(--ease-silk) infinite alternate; }
 @keyframes crest-float {
-  from { transform: translateY(-6px); filter: drop-shadow(0 0 24px rgba(199, 55, 75, 0.2)); }
-  to { transform: translateY(8px); filter: drop-shadow(0 0 48px rgba(199, 55, 75, 0.34)); }
+  from { transform: translateY(-6px); filter: drop-shadow(0 0 24px rgba(201, 169, 106, 0.18)); }
+  to { transform: translateY(8px); filter: drop-shadow(0 0 48px rgba(201, 169, 106, 0.32)); }
 }
 
 /* Aurora glow behind the hero */
 .aurora {
   background:
-    radial-gradient(40% 50% at 20% 30%, rgba(190, 40, 60, 0.18), transparent 70%),
+    radial-gradient(40% 50% at 20% 30%, rgba(201, 169, 106, 0.16), transparent 70%),
     radial-gradient(35% 45% at 80% 20%, rgba(138, 109, 59, 0.18), transparent 70%),
     radial-gradient(50% 60% at 60% 85%, rgba(232, 213, 168, 0.08), transparent 70%);
   filter: blur(10px);
@@ -266,7 +266,7 @@ html[dir="rtl"] .draw-line { transform-origin: right; }
   border-radius: inherit;
   opacity: 0;
   transition: opacity 400ms var(--ease-editorial);
-  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(199, 55, 75, 0.12), transparent 45%);
+  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(201, 169, 106, 0.13), transparent 45%);
 }
 .spotlight:hover::before { opacity: 1; }
 
@@ -340,7 +340,7 @@ html[data-intro="seen"] .intro { display: none; }
 
 .intro-glow {
   position: absolute; left: 50%; top: 38%; width: 70vmin; height: 70vmin; translate: -50% -50%;
-  background: radial-gradient(circle, rgba(199, 55, 75, 0.32) 0%, rgba(199, 55, 75, 0.09) 35%, transparent 65%);
+  background: radial-gradient(circle, rgba(201, 169, 106, 0.28) 0%, rgba(201, 169, 106, 0.08) 35%, transparent 65%);
   opacity: 0; animation: intro-glow 2.2s var(--ease-silk) 0.1s forwards;
 }
 @keyframes intro-glow { 0% { opacity: 0; scale: 0.6; } 60% { opacity: 1; scale: 1.05; } 100% { opacity: 0.85; scale: 1; } }
@@ -365,25 +365,25 @@ html[data-intro="seen"] .intro { display: none; }
 }
 @keyframes intro-crest {
   0% { opacity: 0; transform: scale(0.82); filter: blur(14px) brightness(0.6); }
-  60% { opacity: 1; filter: blur(0) brightness(1.25) drop-shadow(0 0 30px rgba(199, 55, 75, 0.55)); }
-  100% { opacity: 1; transform: scale(1); filter: blur(0) brightness(1) drop-shadow(0 0 22px rgba(199, 55, 75, 0.35)); }
+  60% { opacity: 1; filter: blur(0) brightness(1.25) drop-shadow(0 0 30px rgba(201, 169, 106, 0.55)); }
+  100% { opacity: 1; transform: scale(1); filter: blur(0) brightness(1) drop-shadow(0 0 22px rgba(201, 169, 106, 0.35)); }
 }
 .intro-sheen {
   position: absolute; inset: 14%; pointer-events: none;
   background: linear-gradient(105deg, transparent 35%, rgba(255, 244, 214, 0.55) 50%, transparent 65%);
   background-size: 250% 100%; background-position: 130% 0;
-  -webkit-mask: url("/brand/redtheory-mark.webp") center / contain no-repeat; mask: url("/brand/redtheory-mark.webp") center / contain no-repeat;
+  -webkit-mask: url("/brand/mendes-crest.webp") center / contain no-repeat; mask: url("/brand/mendes-crest.webp") center / contain no-repeat;
   animation: intro-sheen 1.3s var(--ease-silk) 1.35s forwards;
 }
 @keyframes intro-sheen { to { background-position: -30% 0; } }
 
-.intro-name { margin-top: 2.2rem; display: flex; gap: 0.08em; font-family: var(--font-display); font-weight: 300; font-size: clamp(1.5rem, 1.1rem + 2.6vw, 3.2rem); color: #f2ece1; white-space: nowrap; }
-.intro-name span { opacity: 0; letter-spacing: 0.4em; transform: translateY(14px); filter: blur(8px); animation: intro-letter 0.9s var(--ease-editorial) forwards; }
+.intro-name { margin-top: 2.2rem; display: flex; gap: 0.08em; font-family: var(--font-display); font-weight: 300; font-size: clamp(2rem, 1.4rem + 3vw, 3.6rem); color: #f2ece1; }
+.intro-name span { opacity: 0; letter-spacing: 0.6em; transform: translateY(14px); filter: blur(8px); animation: intro-letter 0.9s var(--ease-editorial) forwards; }
 .intro-name span:last-child { letter-spacing: 0; }
 @keyframes intro-letter { to { opacity: 1; transform: none; filter: none; letter-spacing: 0.32em; } }
 .intro-tagline { margin-top: 1rem; font-family: var(--font-mono); font-size: 0.65rem; letter-spacing: 0.4em; text-transform: uppercase; color: var(--color-gold); opacity: 0; animation: intro-fade 0.8s ease 1.85s forwards; }
 .intro-tagline { color: #c9a96a; }
-html[dir="rtl"] .intro-tagline { letter-spacing: 0; font-family: var(--rt-font-rtl); font-size: 0.8rem; }
+html[dir="rtl"] .intro-tagline { letter-spacing: 0; font-family: var(--mendes-font-rtl); font-size: 0.8rem; }
 
 /* Skip: everything resolves and the curtains open immediately */
 .intro-skip .intro-stage { animation: intro-stage-out 0.5s var(--ease-editorial) forwards; }
@@ -429,5 +429,5 @@ html.theme-fade, html.theme-fade * {
 
 /* Light theme: the crest is re-toned to antique gold so it reads on parchment
  * (the opening animation stays dark, so it keeps the original). */
-html[data-theme="light"] img[src="/brand/redtheory-mark.webp"]:not(.intro-crest) { content: url("/brand/redtheory-mark-light.webp"); }
-html[data-theme="light"] img[src="/brand/redtheory-mark-sm.webp"] { content: url("/brand/redtheory-mark-sm-light.webp"); }
+html[data-theme="light"] img[src="/brand/mendes-crest.webp"]:not(.intro-crest) { content: url("/brand/mendes-crest-light.webp"); }
+html[data-theme="light"] img[src="/brand/mendes-crest-sm.webp"] { content: url("/brand/mendes-crest-sm-light.webp"); }

@@ -1,5 +1,5 @@
 /**
- * Motion constants for Red Theory, mirroring the values defined in
+ * Motion constants for Mendes, mirroring the values defined in
  * src/styles/tokens.css. These are the JS-side counterparts needed for
  * things CSS alone can't express — e.g. computing a per-item stagger
  * delay in a list. The canonical values live in tokens.css; keep these

@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 
 export function Container({ children, className = "", narrow = false }: { children: ReactNode; className?: string; narrow?: boolean }) {
-  return <div className={`mx-auto w-full px-5 sm:px-8 lg:px-14 ${narrow ? "max-w-[var(--rt-width-reading)]" : "max-w-[var(--rt-width-structural)]"} ${className}`}>{children}</div>;
+  return <div className={`mx-auto w-full px-5 sm:px-8 lg:px-14 ${narrow ? "max-w-[var(--mendes-width-reading)]" : "max-w-[var(--mendes-width-structural)]"} ${className}`}>{children}</div>;
 }
 
 export function Label({ children, className = "" }: { children: ReactNode; className?: string }) {
@@ -61,9 +61,8 @@ function SealRing({ className = "" }: { className?: string }) {
       <circle cx="100" cy="100" r="96" fill="none" stroke="url(#seal-gold)" strokeWidth="0.6" />
       <circle cx="100" cy="100" r="62" fill="none" stroke="url(#seal-gold)" strokeWidth="0.6" strokeDasharray="1 5" />
       <g className="orbit">
-        <text fill="#c9a96a" fontSize="9.6" fontFamily="IBM Plex Mono, monospace">
-          {/* Stretched to exactly one turn (2π·78 ≈ 490) so the phrase closes on itself. */}
-          <textPath href="#seal-circle" textLength="486" lengthAdjust="spacing">RED THEORY · LAW · CONSULTANCY · NORTH CYPRUS · </textPath>
+        <text fill="#c9a96a" fontSize="10.5" letterSpacing="5.4" fontFamily="IBM Plex Mono, monospace">
+          <textPath href="#seal-circle">MENDES · LAW · CONSULTANCY · NORTH CYPRUS · </textPath>
         </text>
       </g>
     </svg>
@@ -71,7 +70,7 @@ function SealRing({ className = "" }: { className?: string }) {
 }
 
 /**
- * The firm's seal: a slowly orbiting text ring with the Red Theory crest in
+ * The firm's seal: a slowly orbiting text ring with the Mendes crest in
  * the centre. `bare` renders only the ring (for layouts that place the
  * crest themselves).
  */
@@ -82,7 +81,7 @@ export function Seal({ className = "", bare = false }: { className?: string; bar
     <span aria-hidden className={`${positioned ? "" : "relative"} block ${className}`}>
       <SealRing className="absolute inset-0 h-full w-full" />
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/brand/redtheory-mark.webp" alt="" className="crest-float absolute inset-0 m-auto h-[58%] w-auto object-contain" />
+      <img src="/brand/mendes-crest.webp" alt="" className="crest-float absolute inset-0 m-auto h-[58%] w-auto object-contain" />
     </span>
   );
 }

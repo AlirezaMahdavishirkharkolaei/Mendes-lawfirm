@@ -107,7 +107,7 @@ export async function buildAndSendMonthlyReport(ref = new Date(), force = false)
   if (existing && !force) return { period, sentTo: [], skipped: true };
 
   const settings = await getSettings();
-  const firm = settings.firm_name || "Red Theory";
+  const firm = settings.firm_name || "Mendes";
   const recipients = Array.from(new Set([...emailList(settings.report_recipients), ...emailList(settings.boss_email), ...emailList(settings.owner_email)]));
   const stats = await collectStats(start, end, period);
   const summary = await narrative(stats, firm);
@@ -137,7 +137,7 @@ ${table([
   row("AI assistant conversations", `${stats.chatSessions} (referred to a specialist: ${stats.chatReferrals})`),
   row("Student articles", `${stats.articlesSubmitted} submitted · ${stats.articlesPublished} published`),
 ])}
-<p style="margin-top:24px"><a href="${esc((await siteUrl()))}/admin/outreach" style="color:#9e1f31">Open the outreach dashboard</a></p>`,
+<p style="margin-top:24px"><a href="${esc((await siteUrl()))}/admin/outreach" style="color:#8a6d3b">Open the outreach dashboard</a></p>`,
   });
 
   if (recipients.length) {

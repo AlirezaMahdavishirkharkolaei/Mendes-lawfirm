@@ -29,7 +29,7 @@ export const ADMIN_TR: Record<string, string> = {
   "Testing…": "Test ediliyor…",
   "Light theme": "Açık tema",
   "Dark theme": "Koyu tema",
-  "Red Theory": "Red Theory",
+  Mendes: "Mendes",
 
   // Dashboard
   "Good day": "İyi günler",

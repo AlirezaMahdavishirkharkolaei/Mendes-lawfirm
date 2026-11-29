@@ -4,7 +4,7 @@ import { createWorkersCacheConfig } from "@vinext/cloudflare/cache/config";
 const cache = await createWorkersCacheConfig();
 
 /**
- * Red Theory platform — Cloudflare Worker definition.
+ * Mendes platform — Cloudflare Worker definition.
  *
  * Everything the app needs at runtime is declared here: the D1 database,
  * the R2 bucket for case documents and article attachments, outbound
@@ -42,13 +42,13 @@ export default defineConfig({
       // and the deploy aborts if the local binding differs from the remote one.
       DB: bindings.d1({ id: "5c6beb27-17a4-493d-969b-289273e4b7b4" }),
       // Optional: enable R2 on the account and uncomment for larger uploads.
-      // FILES: bindings.r2({ name: "redtheory-files" }),
+      // FILES: bindings.r2({ name: "mendes-files" }),
       EMAIL: bindings.sendEmail(),
 
       // First-run defaults (overridable in Admin → Settings).
       // Public origin, used in e-mail links and metadata. Change it when a custom domain is added.
       SITE_URL: bindings.text("https://mendes.lawyer-alirezamahdavi.workers.dev"),
-      MAIL_FROM: bindings.text("no-reply@redtheory.law"),
+      MAIL_FROM: bindings.text("no-reply@mendes.law"),
       AI_PROVIDER: bindings.text("gemini"),
       AI_MODEL: bindings.text("gemini-3.8-flash"),
 

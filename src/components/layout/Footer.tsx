@@ -9,7 +9,7 @@ export function Footer({ locale, d, office }: { locale: string; d: Dictionary; o
   return (
     <footer className="relative mt-32 overflow-hidden border-t border-line bg-night-2">
       <div aria-hidden className="pointer-events-none absolute -bottom-24 left-1/2 -translate-x-1/2 select-none whitespace-nowrap font-display text-[22vw] font-light uppercase leading-none tracking-[0.1em] text-white/[0.025]" dir="ltr">
-        Red Theory
+        Mendes
       </div>
       <Container className="relative grid gap-14 py-20 md:grid-cols-12">
         <div className="md:col-span-5">
@@ -45,7 +45,7 @@ export function Footer({ locale, d, office }: { locale: string; d: Dictionary; o
       </Container>
       <div className="hairline" />
       <Container className="flex flex-col items-center justify-between gap-3 py-7 font-mono text-[0.65rem] uppercase tracking-[0.16em] text-ivory-muted/70 sm:flex-row">
-        <span>© {year} Red Theory Law &amp; Consultancy. {d.footer.rights}</span>
+        <span>© {year} Mendes Law &amp; Consultancy. {d.footer.rights}</span>
         <span className="flex flex-wrap items-center justify-center gap-5">
           <Link href={l("/privacy")} className="link-grow hover:text-gold-light">{d.legal.privacy}</Link>
           <Link href={l("/terms")} className="link-grow hover:text-gold-light">{d.legal.terms}</Link>

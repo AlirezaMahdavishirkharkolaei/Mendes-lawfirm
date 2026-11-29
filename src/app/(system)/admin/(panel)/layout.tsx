@@ -47,9 +47,9 @@ export default async function PanelLayout({ children }: { children: ReactNode })
         <div className="flex items-center justify-between gap-3">
         <Link href="/admin" className="flex items-center gap-3">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/redtheory-mark-sm.webp" alt="" width={34} height={42} className="h-11 w-9 object-contain" />
+          <img src="/brand/mendes-crest-sm.webp" alt="" width={34} height={42} className="h-11 w-9 object-contain" />
           <span>
-            <span className="block font-display text-lg uppercase tracking-[0.3em]">{t("Red Theory")}</span>
+            <span className="block font-display text-lg uppercase tracking-[0.3em]">{t("Mendes")}</span>
             <span className="block font-mono text-[0.55rem] uppercase tracking-[0.3em] text-ivory-muted">{t("Control room")}</span>
           </span>
         </Link>

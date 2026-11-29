@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
       citation_title: a.title,
       citation_author: a.author_name,
       citation_publication_date: (a.published_at ?? "").slice(0, 10).replace(/-/g, "/"),
-      citation_publisher: "Red Theory Law & Consultancy",
+      citation_publisher: "Mendes Law & Consultancy",
     },
   };
 }
@@ -43,7 +43,7 @@ export default async function ArticlePage({ params }: { params: Params }) {
 
   const url = `${(await siteUrl())}/${asLocale(a.locale)}/insights/${a.slug}`;
   const year = (a.published_at ?? a.created_at).slice(0, 4);
-  const citation = `${a.author_name}, “${a.title}” (${year}) Red Theory Insights. Available at: ${url}`;
+  const citation = `${a.author_name}, “${a.title}” (${year}) Mendes Insights. Available at: ${url}`;
   const dir = localeMeta[asLocale(a.locale)].dir;
 
   return (

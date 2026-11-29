@@ -1,115 +1,109 @@
 /**
- * Red Theory design tokens — "Obsidian, Crimson & Champagne" (v2.0)
+ * Mendes design tokens — "Obsidian & Champagne" (v1.0)
  *
  * Single source of truth for brand values. Tailwind utilities read these
  * through the @theme block in src/app/globals.css (bg-night, text-gold,
  * font-display …). Change a value here and it propagates everywhere.
  *
- * Palette: a near-black obsidian base, warm ivory text, a deep crimson
- * accent (the "red" of Red Theory) and champagne hairlines. The accent is
- * reserved for emphasis — marks, links, focus and primary actions — never
- * large fills, which is what keeps it reading as luxury.
- *
- * Naming: the accent tokens kept their historical names (gold, gold-light,
- * gold-deep, fill-*, on-gold) so no component had to change; they now hold
- * the crimson family. --rt-line stays champagne.
+ * Palette: a near-black obsidian base, warm ivory text and a restrained
+ * champagne-gold accent. Gold is reserved for emphasis — hairlines,
+ * marks, focus and primary actions — never large fills, which is what
+ * keeps it reading as luxury rather than decoration.
  */
 :root {
   /* Surfaces */
-  --rt-night: #0a0a0c;          /* page background */
-  --rt-night-2: #111114;        /* raised surface */
-  --rt-night-3: #18181c;        /* cards / inputs */
-  --rt-paper: #f4efe6;          /* ivory editorial sections */
-  --rt-paper-2: #ebe3d4;
+  --mendes-night: #0a0a0c;          /* page background */
+  --mendes-night-2: #111114;        /* raised surface */
+  --mendes-night-3: #18181c;        /* cards / inputs */
+  --mendes-paper: #f4efe6;          /* ivory editorial sections */
+  --mendes-paper-2: #ebe3d4;
 
   /* Text */
-  --rt-ivory: #f2ece1;          /* primary text on dark */
-  --rt-ivory-muted: #a59d8f;    /* secondary text on dark */
-  --rt-ink: #16140f;            /* text on paper */
-  --rt-ink-muted: #6a6253;
+  --mendes-ivory: #f2ece1;          /* primary text on dark */
+  --mendes-ivory-muted: #a59d8f;    /* secondary text on dark */
+  --mendes-ink: #16140f;            /* text on paper */
+  --mendes-ink-muted: #6a6253;
 
-  /* Accent: crimson (AA on the obsidian base) */
-  --rt-gold: #d9505f;
-  --rt-gold-light: #ee8b93;
-  --rt-gold-deep: #9b1f30;
-  /* Hairlines stay champagne */
-  --rt-line: rgba(201, 169, 106, 0.18);
-  --rt-line-strong: rgba(201, 169, 106, 0.42);
-  --rt-champagne: #c9a96a;
+  /* Accent */
+  --mendes-gold: #c9a96a;
+  --mendes-gold-light: #e8d5a8;
+  --mendes-gold-deep: #8a6d3b;
+  --mendes-line: rgba(201, 169, 106, 0.18);
+  --mendes-line-strong: rgba(201, 169, 106, 0.42);
 
-  /* Accent fills (buttons, badges) and the text that sits on them */
-  --rt-fill-1: #c7374b;
-  --rt-fill-2: #9e1f31;
-  --rt-fill-3: #5f0f1b;
-  --rt-on-gold: #fbf3e6;
-  --rt-shadow: rgba(0, 0, 0, 0.9);
+  /* Gold fills (buttons, badges) and the text that sits on them */
+  --mendes-fill-1: #e8d5a8;
+  --mendes-fill-2: #c9a96a;
+  --mendes-fill-3: #8a6d3b;
+  --mendes-on-gold: #0a0a0c;
+  --mendes-shadow: rgba(0, 0, 0, 0.9);
 
   /* Utility (kept subordinate to the brand palette) */
-  --rt-success: #7fae8f;
-  --rt-danger: #d98476;
-  --rt-warning: #d8b46a;
+  --mendes-success: #7fae8f;
+  --mendes-danger: #d98476;
+  --mendes-warning: #d8b46a;
 
   /* Typography */
-  --rt-font-display: "Cormorant Garamond Variable", "Cormorant Garamond", ui-serif, Georgia, serif;
-  --rt-font-body: "Inter Variable", Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --rt-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-  --rt-font-rtl: "Vazirmatn Variable", Vazirmatn, Tahoma, sans-serif;
+  --mendes-font-display: "Cormorant Garamond Variable", "Cormorant Garamond", ui-serif, Georgia, serif;
+  --mendes-font-body: "Inter Variable", Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mendes-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --mendes-font-rtl: "Vazirmatn Variable", Vazirmatn, Tahoma, sans-serif;
 
-  --rt-text-ui-sm: 0.75rem;
-  --rt-text-ui: 0.875rem;
-  --rt-text-body: 1rem;
-  --rt-text-lead: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
-  --rt-text-h3: clamp(1.375rem, 1.2rem + 0.6vw, 1.75rem);
-  --rt-text-h2: clamp(2rem, 1.5rem + 2vw, 3.25rem);
-  --rt-text-h1: clamp(2.5rem, 1.8rem + 3vw, 4.5rem);
-  --rt-text-display: clamp(3rem, 1.6rem + 6vw, 7.5rem);
+  --mendes-text-ui-sm: 0.75rem;
+  --mendes-text-ui: 0.875rem;
+  --mendes-text-body: 1rem;
+  --mendes-text-lead: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+  --mendes-text-h3: clamp(1.375rem, 1.2rem + 0.6vw, 1.75rem);
+  --mendes-text-h2: clamp(2rem, 1.5rem + 2vw, 3.25rem);
+  --mendes-text-h1: clamp(2.5rem, 1.8rem + 3vw, 4.5rem);
+  --mendes-text-display: clamp(3rem, 1.6rem + 6vw, 7.5rem);
 
   /* Layout */
-  --rt-width-structural: 1320px;
-  --rt-width-reading: 740px;
+  --mendes-width-structural: 1320px;
+  --mendes-width-reading: 740px;
 
   /* Motion */
-  --rt-ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
-  --rt-ease-silk: cubic-bezier(0.65, 0, 0.35, 1);
-  --rt-duration-hover: 220ms;
-  --rt-duration-reveal: 900ms;
-  --rt-reveal-distance: 28px;
+  --mendes-ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+  --mendes-ease-silk: cubic-bezier(0.65, 0, 0.35, 1);
+  --mendes-duration-hover: 220ms;
+  --mendes-duration-reveal: 900ms;
+  --mendes-reveal-distance: 28px;
 }
 
 /**
- * "Ivory & Crimson" — the light theme.
+ * "Ivory & Antique Gold" — the light theme.
  *
  * Same brand, daylight edition: a warm parchment base instead of white,
- * deep espresso ink instead of black, and a deep crimson dark enough to
- * read as text (WCAG AA on the parchment), with antique-gold hairlines. Hover states go *deeper* rather
- * than lighter, which keeps the accent looking expensive on a light page.
+ * deep espresso ink instead of black, and an antique gold dark enough to
+ * read as text (WCAG AA on the parchment). Hover states go *deeper* rather
+ * than lighter, which is what keeps gold looking expensive on a light page.
  * Chosen per visitor with the theme switch; stored in localStorage.
  */
 html[data-theme="light"] {
-  --rt-night: #f7f2e9;
-  --rt-night-2: #efe7da;
-  --rt-night-3: #fffcf6;
-  --rt-paper: #e9dfcc;
-  --rt-paper-2: #ded1b8;
+  --mendes-night: #f7f2e9;
+  --mendes-night-2: #efe7da;
+  --mendes-night-3: #fffcf6;
+  --mendes-paper: #e9dfcc;
+  --mendes-paper-2: #ded1b8;
 
-  --rt-ivory: #1d1914;
-  --rt-ivory-muted: #6a604f;
-  --rt-ink: #1d1914;
-  --rt-ink-muted: #5d5444;
+  --mendes-ivory: #1d1914;
+  --mendes-ivory-muted: #6a604f;
+  --mendes-ink: #1d1914;
+  --mendes-ink-muted: #5d5444;
 
-  --rt-gold: #a11d30;
-  --rt-gold-light: #7e1424;
-  --rt-gold-deep: #5c0d19;
-  --rt-line: rgba(140, 106, 44, 0.2);
-  --rt-line-strong: rgba(140, 106, 44, 0.45);
+  --mendes-gold: #8c6a2c;
+  --mendes-gold-light: #6f521d;
+  --mendes-gold-deep: #5a4216;
+  --mendes-line: rgba(140, 106, 44, 0.2);
+  --mendes-line-strong: rgba(140, 106, 44, 0.45);
 
-  --rt-fill-1: #c43a4d;
-  --rt-fill-2: #a11d30;
-  --rt-fill-3: #6c1120;
-  --rt-on-gold: #fff8ef;
-  --rt-shadow: rgba(74, 56, 24, 0.28);
+  --mendes-fill-1: #ead2a0;
+  --mendes-fill-2: #c19a52;
+  --mendes-fill-3: #8c6a2c;
+  --mendes-on-gold: #17120a;
+  --mendes-shadow: rgba(74, 56, 24, 0.28);
 
-  --rt-success: #3d7650;
-  --rt-danger: #a4473a;
-  --rt-warning: #8f6719;
+  --mendes-success: #3d7650;
+  --mendes-danger: #a4473a;
+  --mendes-warning: #8f6719;
 }

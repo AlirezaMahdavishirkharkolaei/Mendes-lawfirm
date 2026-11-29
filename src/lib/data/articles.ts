@@ -136,7 +136,7 @@ export async function reviewArticle(id: string, status: ArticleStatus, note: str
   const locale = asLocale(author.locale);
   const settings = await getSettings();
   const url = `${(await siteUrl())}/${asLocale(article.locale)}/insights/${article.slug}`;
-  await sendMail({ to: author.email, ...articleDecision(locale, status, article.title, url, note, settings.firm_name || "Red Theory") });
+  await sendMail({ to: author.email, ...articleDecision(locale, status, article.title, url, note, settings.firm_name || "Mendes") });
 }
 
 export async function updateArticleContent(id: string, fields: { title: string; abstract: string; body: string; keywords: string[]; category: string | null }, actor: string) {

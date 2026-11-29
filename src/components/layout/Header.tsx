@@ -43,7 +43,7 @@ export function Header({ locale, items, cta, portal, labels }: { locale: string;
 
   return (
     <header className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ease-editorial ${scrolled ? "border-b border-line bg-night/75 backdrop-blur-xl" : "border-b border-transparent bg-transparent"}`}>
-      <div className="mx-auto flex h-20 max-w-[var(--rt-width-structural)] items-center justify-between gap-6 px-5 sm:px-8 lg:px-14">
+      <div className="mx-auto flex h-20 max-w-[var(--mendes-width-structural)] items-center justify-between gap-6 px-5 sm:px-8 lg:px-14">
         <Wordmark locale={locale} />
 
         <nav aria-label="Primary" className="hidden items-center gap-7 xl:flex">
@@ -54,7 +54,7 @@ export function Header({ locale, items, cta, portal, labels }: { locale: string;
           ))}
         </nav>
 
-        <div className="flex shrink-0 items-center gap-2 sm:gap-3">
+        <div className="flex items-center gap-3">
           <LanguageSwitcher locale={locale} label={labels.language} />
           <ThemeToggle labels={{ light: labels.themeLight, dark: labels.themeDark }} />
           <Link href={portal.href} className="hidden rounded-[2px] border border-line px-4 py-2.5 font-mono text-[0.65rem] uppercase tracking-[0.18em] text-ivory-muted transition-colors hover:border-gold hover:text-gold-light lg:inline-flex">

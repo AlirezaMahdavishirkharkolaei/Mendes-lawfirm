@@ -53,7 +53,7 @@ export async function sendMail(mail: Mail): Promise<SendResult> {
   if (recipients.length === 0) return { ok: false, error: "no recipients" };
 
   const settings = await getSettings();
-  const firm = settings.firm_name || "Red Theory";
+  const firm = settings.firm_name || "Mendes";
   const resendKey = optional("RESEND_API_KEY");
 
   if (resendKey) {
@@ -90,7 +90,7 @@ export async function sendMail(mail: Mail): Promise<SendResult> {
     }
   }
 
-  const from = settings.mail_from || optional("MAIL_FROM") || "no-reply@redtheory.law";
+  const from = settings.mail_from || optional("MAIL_FROM") || "no-reply@mendes.law";
   try {
     const result = await getEnv().EMAIL.send({
       to: recipients,

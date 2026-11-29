@@ -47,7 +47,7 @@ Everything is disabled under `prefers-reduced-motion: reduce`. Content is visibl
 
 Visitors (and admins) can switch between the dark brand theme and a light
 edition with the sun/moon button in the header or the admin sidebar. The
-choice is stored in `localStorage` (`rt_theme`) and applied before first
+choice is stored in `localStorage` (`mendes_theme`) and applied before first
 paint by `themeBootScript` (`src/lib/boot-scripts.ts`), so cached pages stay
 identical for everyone and there is no flash.
 
@@ -57,5 +57,5 @@ identical for everyone and there is no flash.
   parchment base, and hover states go deeper rather than lighter.
 - Gold fills use `bg-gold-sheen` / `bg-gold-fill` with `text-on-gold`, never
   `text-night`, so buttons keep their contrast in both themes.
-- The crest is swapped for a re-toned asset (`redtheory-mark-light.webp`).
+- The crest is swapped for a re-toned asset (`mendes-crest-light.webp`).
 - The opening animation always stays dark.
